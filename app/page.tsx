@@ -3,55 +3,55 @@ import { SectionIntro } from "../components/section-intro";
 
 const expertiseCards = [
   {
-    title: "Business Analysis",
-    description: "Clarify business needs, priorities, and stakeholder expectations.",
+    title: "Analyse business",
+    description: "Clarifier les besoins, les priorités et les attentes des parties prenantes.",
     href: "/business-analysis",
-    linkLabel: "Learn more",
+    linkLabel: "En savoir plus",
   },
   {
-    title: "Functional Analysis",
-    description: "Translate complexity into clear functional requirements and usable deliverables.",
+    title: "Analyse fonctionnelle",
+    description: "Transformer la complexité en exigences fonctionnelles claires et en livrables utiles.",
     href: "/business-analysis",
-    linkLabel: "View details",
+    linkLabel: "Voir le détail",
   },
   {
-    title: "Business Process Management",
-    description: "Structure flows, improve visibility, and support operational consistency.",
+    title: "Gestion des processus",
+    description: "Structurer les flux, améliorer la lisibilité et soutenir la cohérence opérationnelle.",
     href: "/methodology",
-    linkLabel: "See approach",
+    linkLabel: "Découvrir l'approche",
   },
   {
-    title: "Project Coordination",
-    description: "Support alignment, momentum, and delivery across business and IT teams.",
+    title: "Coordination de projet",
+    description: "Soutenir l'alignement, la dynamique et l'exécution entre les équipes métier et IT.",
     href: "/methodology",
-    linkLabel: "Explore method",
+    linkLabel: "Explorer la méthode",
   },
 ];
 
 const processSteps = [
-  "Understand the context",
-  "Facilitate workshops",
-  "Structure requirements",
-  "Produce documentation",
-  "Support delivery",
+  "Comprendre le contexte",
+  "Animer les ateliers",
+  "Structurer les exigences",
+  "Produire la documentation",
+  "Soutenir la livraison",
 ];
 
 const impactCards = [
   {
-    title: "Stronger decision clarity",
-    description: "Reduce ambiguity and make priorities easier to align.",
+    title: "Décisions plus claires",
+    description: "Réduire l'ambiguïté et faciliter l'alignement sur les priorités.",
   },
   {
-    title: "Structured documentation",
-    description: "Provide clear, traceable material for project teams and stakeholders.",
+    title: "Documentation structurée",
+    description: "Fournir des supports clairs et traçables pour les équipes projet et les parties prenantes.",
   },
   {
-    title: "Business / IT alignment",
-    description: "Create a more shared understanding between delivery actors.",
+    title: "Alignement métier / IT",
+    description: "Créer une compréhension plus partagée entre les acteurs de la livraison.",
   },
   {
-    title: "Confidence in execution",
-    description: "Support projects with a more stable and readable working framework.",
+    title: "Exécution plus fiable",
+    description: "Soutenir les projets avec un cadre de travail plus stable et plus lisible.",
   },
 ];
 
@@ -63,16 +63,17 @@ export default function HomePage() {
           <div className="home-hero-copy home-hero-copy-clean">
             <div className="home-hero-heading">
               <p className="hero-kicker">Senior Business &amp; Functional Analyst</p>
-              <h1>Structure business needs and move transformation forward.</h1>
+              <h1>Structurer les besoins métier et faire avancer la transformation.</h1>
               <p className="hero-text home-hero-text">
-                I help organisations clarify needs, align stakeholders, and turn
-                complexity into structured requirements that support delivery.
+                J&apos;aide les organisations à clarifier leurs besoins, aligner les
+                parties prenantes et transformer la complexité en exigences
+                structurées utiles à la livraison.
               </p>
             </div>
 
             <div className="hero-actions">
               <Link className="button button-primary" href="/contact">
-                Contact me
+                Me contacter
               </Link>
               <a
                 className="button button-secondary"
@@ -80,51 +81,51 @@ export default function HomePage() {
                 target="_blank"
                 rel="noreferrer"
               >
-                View LinkedIn
+                Voir LinkedIn
               </a>
             </div>
 
-            <div className="home-hero-metrics" aria-label="Consulting highlights">
+            <div className="home-hero-metrics" aria-label="Points forts du conseil">
               <article className="home-metric-card">
                 <span>01</span>
-                <p>Structured requirements</p>
+                <p>Exigences structurées</p>
               </article>
               <article className="home-metric-card">
                 <span>02</span>
-                <p>Business / IT alignment</p>
+                <p>Alignement métier / IT</p>
               </article>
               <article className="home-metric-card">
                 <span>03</span>
-                <p>Delivery support</p>
+                <p>Soutien à la livraison</p>
               </article>
             </div>
           </div>
 
           <aside className="home-hero-panel home-hero-panel-compact">
             <div className="home-hero-panel-top">
-              <p className="hero-card-label">Positioning</p>
-              <h2>Premium consulting support for complex delivery environments.</h2>
+              <p className="hero-card-label">Positionnement</p>
+              <h2>Un accompagnement premium pour les environnements projet complexes.</h2>
               <p>
-                Clear framing, stronger documentation, and a more structured path
-                from business need to execution.
+                Un cadrage plus clair, une documentation plus solide et un chemin
+                plus structuré entre le besoin métier et l&apos;exécution.
               </p>
             </div>
             <div className="home-hero-panel-grid">
               <article>
-                <strong>Need framing</strong>
-                <p>Clarify scope, expectations, and priorities.</p>
+                <strong>Cadrage du besoin</strong>
+                <p>Clarifier le périmètre, les attentes et les priorités.</p>
               </article>
               <article>
-                <strong>Functional structure</strong>
-                <p>Turn complexity into usable project material.</p>
+                <strong>Structure fonctionnelle</strong>
+                <p>Transformer la complexité en matière projet exploitable.</p>
               </article>
               <article>
-                <strong>Stakeholder alignment</strong>
-                <p>Support shared understanding across teams.</p>
+                <strong>Alignement des parties prenantes</strong>
+                <p>Soutenir une compréhension partagée entre les équipes.</p>
               </article>
               <article>
-                <strong>Transformation support</strong>
-                <p>Provide structure in evolving environments.</p>
+                <strong>Soutien à la transformation</strong>
+                <p>Apporter de la structure dans des contextes en évolution.</p>
               </article>
             </div>
           </aside>
@@ -135,9 +136,9 @@ export default function HomePage() {
         <div className="container home-section-stack">
           <div className="consulting-section-header">
             <SectionIntro
-              eyebrow="Expertise"
-              title="Core consulting expertise."
-              description="A concise overview of the main intervention areas."
+              eyebrow="Expertises"
+              title="Les expertises clés."
+              description="Un aperçu synthétique des principaux domaines d'intervention."
             />
           </div>
 
@@ -159,9 +160,9 @@ export default function HomePage() {
         <div className="container home-section-stack">
           <div className="consulting-section-header">
             <SectionIntro
-              eyebrow="Process"
-              title="A clear way of working."
-              description="A simple consulting process designed to support clarity and delivery."
+              eyebrow="Méthode"
+              title="Une façon de travailler claire et structurée."
+              description="Un processus simple conçu pour soutenir la clarté et la livraison."
             />
           </div>
 
@@ -180,9 +181,9 @@ export default function HomePage() {
         <div className="container home-section-stack">
           <div className="consulting-section-header">
             <SectionIntro
-              eyebrow="Value / Impact"
-              title="What this brings to your projects."
-              description="Short, practical outcomes for organisations working in complex contexts."
+              eyebrow="Valeur"
+              title="Ce que cela apporte à vos projets."
+              description="Des bénéfices concrets pour les organisations qui évoluent dans des contextes complexes."
             />
           </div>
 
@@ -202,12 +203,12 @@ export default function HomePage() {
         <div className="container cta-panel consulting-cta-panel">
           <div>
             <p className="eyebrow">Contact</p>
-            <h2>Discuss your business analysis and transformation needs.</h2>
-            <p>Let&apos;s start with a focused conversation about your context and priorities.</p>
+            <h2>Échangeons sur vos besoins en analyse business et en transformation.</h2>
+            <p>Commençons par une discussion ciblée autour de votre contexte et de vos priorités.</p>
           </div>
           <div className="cta-actions">
             <Link className="button button-primary" href="/contact">
-              Contact me
+              Me contacter
             </Link>
             <a
               className="button button-secondary"
@@ -215,7 +216,7 @@ export default function HomePage() {
               target="_blank"
               rel="noreferrer"
             >
-              View LinkedIn
+              Voir LinkedIn
             </a>
           </div>
         </div>

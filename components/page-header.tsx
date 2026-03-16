@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionIntro } from "./section-intro";
 
 type PageHeaderProps = {
@@ -7,6 +8,8 @@ type PageHeaderProps = {
   panelLabel: string;
   panelTitle: string;
   panelText: string;
+  imageSrc?: string;
+  imageAlt?: string;
 };
 
 export function PageHeader({
@@ -16,6 +19,8 @@ export function PageHeader({
   panelLabel,
   panelTitle,
   panelText,
+  imageSrc,
+  imageAlt = "",
 }: PageHeaderProps) {
   return (
     <div className="page-header">
@@ -26,11 +31,31 @@ export function PageHeader({
           description={description}
         />
       </div>
-      <aside className="page-header-panel">
-        <p className="home-card-label">{panelLabel}</p>
-        <h3>{panelTitle}</h3>
-        <p>{panelText}</p>
-      </aside>
+      {imageSrc ? (
+        <aside className="page-header-visual">
+          <div className="page-header-visual-frame">
+            <Image
+              className="page-header-image"
+              src={imageSrc}
+              alt={imageAlt}
+              width={1200}
+              height={900}
+              priority
+            />
+          </div>
+          <div className="page-header-panel page-header-panel-floating">
+            <p className="home-card-label">{panelLabel}</p>
+            <h3>{panelTitle}</h3>
+            <p>{panelText}</p>
+          </div>
+        </aside>
+      ) : (
+        <aside className="page-header-panel">
+          <p className="home-card-label">{panelLabel}</p>
+          <h3>{panelTitle}</h3>
+          <p>{panelText}</p>
+        </aside>
+      )}
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import { PageHeader } from "../../components/page-header";
+import Image from "next/image";
 import { PageSection } from "../../components/page-section";
 
 const topics = [
@@ -31,17 +31,17 @@ const valuePoints = [
 export default function BusinessAnalysisPage() {
   return (
     <PageSection>
-      <PageHeader
-        eyebrow="Analyse business"
-        title="J'aide à transformer des besoins complexes en exigences claires et exploitables."
-        description="Mon travail consiste à créer un cadre structuré autour du besoin afin de faciliter la compréhension, la décision et la mise en oeuvre."
-        panelLabel="Positionnement"
-        panelTitle="Une intervention orientée clarté, structure et qualité documentaire."
-        panelText="L'objectif reste constant : rendre le besoin plus lisible, mieux partagé et plus utile à la progression du projet."
-      />
+      <section className="business-analysis-hero">
+        <p className="eyebrow">Analyse business</p>
+        <h1>J'aide à transformer des besoins complexes en exigences claires et exploitables.</h1>
+        <p className="business-analysis-hero-text">
+          Mon travail consiste à créer un cadre structuré autour du besoin afin de
+          faciliter la compréhension, la décision et la mise en oeuvre.
+        </p>
+      </section>
 
-      <div className="page-content-grid">
-        <article className="page-lead-card">
+      <section className="business-analysis-layout">
+        <article className="page-lead-card business-analysis-approach">
           <p className="home-card-label">Approche</p>
           <h3>Un travail en amont et tout au long du projet.</h3>
           <p>
@@ -52,32 +52,48 @@ export default function BusinessAnalysisPage() {
           <p>
             La qualité de la documentation est un point fort central de mon
             approche. Je veille à ce que les exigences soient structurées,
-            compréhensibles et suffisamment précises pour soutenir le travail
-            des équipes projet et limiter les zones d&apos;ambiguïté.
+            compréhensibles et suffisamment précises pour soutenir le travail des
+            équipes projet et limiter les zones d&apos;ambiguïté.
           </p>
         </article>
+      </section>
 
-        <div className="page-card-stack">
-          <div className="page-mini-grid">
-            {valuePoints.map((item) => (
-              <article className="feature-card page-feature-card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-              </article>
-            ))}
-          </div>
-
-          <article className="list-card page-list-card">
-            <p className="home-card-label">Interventions</p>
-            <h3>Je peux notamment intervenir sur</h3>
-            <ul>
-              {topics.map((topic) => (
-                <li key={topic}>{topic}</li>
-              ))}
-            </ul>
+      <section className="page-mini-grid business-analysis-mini-grid">
+        {valuePoints.map((item) => (
+          <article className="feature-card page-feature-card" key={item.title}>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
           </article>
-        </div>
-      </div>
+        ))}
+      </section>
+
+      <section className="business-analysis-interventions-layout">
+        <article className="list-card page-list-card business-analysis-interventions">
+          <p className="home-card-label">Interventions</p>
+          <h3>Je peux notamment intervenir sur</h3>
+          <ul>
+            {topics.map((topic) => (
+              <li key={topic}>{topic}</li>
+            ))}
+          </ul>
+        </article>
+
+        <article className="business-analysis-illustration-card">
+          <div className="illustration-image">
+            <div className="illustration-bg" />
+            <div className="illustration-section-frame business-analysis-illustration-frame">
+              <Image
+                className="illustration-section-image"
+                src="/images/Business-analyst.png"
+                alt="Business analysis illustration"
+                width={420}
+                height={320}
+                priority
+              />
+            </div>
+          </div>
+        </article>
+      </section>
     </PageSection>
   );
 }

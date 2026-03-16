@@ -828,6 +828,165 @@ h3 {
   padding-bottom: 5.5rem;
 }
 
+.illustration-section {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.illustration-section-copy {
+  max-width: 42rem;
+  padding: 0.25rem 0.25rem 0.25rem 0;
+}
+
+.illustration-section-copy h1 {
+  max-width: 11ch;
+}
+
+.illustration-section-description {
+  max-width: 38rem;
+  margin: 1.3rem 0 0;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.76;
+}
+
+.illustration-section-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.illustration-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.illustration-bg {
+  position: absolute;
+  top: -1.5rem;
+  right: -1.5rem;
+  width: 72%;
+  height: 72%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(36, 95, 168, 0.18), rgba(130, 167, 220, 0.08) 52%, transparent 74%);
+  filter: blur(8px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.illustration-section-frame {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  min-height: auto;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(242, 247, 253, 0.84)),
+    radial-gradient(circle at top right, rgba(36, 95, 168, 0.16), transparent 34%);
+  box-shadow: var(--shadow-card);
+  z-index: 1;
+}
+
+.illustration-section-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(36, 95, 168, 0.08));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.illustration-section-image {
+  width: min(100%, 420px);
+  height: auto;
+  object-fit: contain;
+}
+
+.business-analysis-hero {
+  max-width: 1000px;
+  margin-bottom: 3rem;
+}
+
+.business-analysis-hero h1 {
+  max-width: 1000px;
+}
+
+.business-analysis-hero-text {
+  max-width: 1000px;
+  margin: 1.4rem 0 0;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.78;
+}
+
+.business-analysis-layout {
+  margin-bottom: 1.5rem;
+}
+
+.business-analysis-approach {
+  min-height: 100%;
+}
+
+.business-analysis-illustration-card {
+  position: relative;
+  padding: 1.35rem;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(244, 248, 253, 0.88));
+  box-shadow: var(--shadow-card);
+}
+
+.business-analysis-illustration-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(36, 95, 168, 0.08));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.business-analysis-illustration-frame {
+  min-height: 0;
+  padding: 1.8rem;
+}
+
+.business-analysis-mini-grid {
+  margin-bottom: 1.5rem;
+}
+
+.business-analysis-interventions-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.14fr) minmax(320px, 0.86fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.business-analysis-interventions {
+  width: 100%;
+  min-height: 100%;
+}
+
 .page-header {
   position: relative;
   display: grid;
@@ -855,6 +1014,55 @@ h3 {
 
 .page-header-main .section-intro p:last-child {
   max-width: 46rem;
+}
+
+.page-header-visual {
+  position: relative;
+  display: grid;
+  align-items: stretch;
+}
+
+.page-header-visual-frame {
+  position: relative;
+  overflow: hidden;
+  min-height: 420px;
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(242, 247, 253, 0.84)),
+    radial-gradient(circle at top right, rgba(36, 95, 168, 0.16), transparent 34%);
+  box-shadow: var(--shadow-card);
+}
+
+.page-header-visual-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(36, 95, 168, 0.08));
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.page-header-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-header-panel-floating {
+  position: absolute;
+  right: 1.1rem;
+  bottom: 1.1rem;
+  max-width: 280px;
+  backdrop-filter: blur(14px);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(247, 250, 254, 0.82));
 }
 
 .page-header-panel,
@@ -1363,11 +1571,17 @@ h3 {
   .home-hero-shell,
   .home-value-layout,
   .home-section-heading-split,
+  .illustration-section,
+  .business-analysis-interventions-layout,
   .page-header,
   .page-content-grid,
   .page-content-grid-wide,
   .page-contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .page-header-visual-frame {
+    min-height: 360px;
   }
 
   .consulting-card-grid,
@@ -1470,6 +1684,28 @@ h3 {
     padding: 1.4rem;
   }
 
+  .business-analysis-illustration-card {
+    padding: 1rem;
+  }
+
+  .business-analysis-hero {
+    margin-bottom: 2.4rem;
+  }
+
+  .business-analysis-mini-grid {
+    margin-bottom: 1.25rem;
+  }
+
+  .illustration-section-copy {
+    padding-right: 0;
+  }
+
+  .page-header-panel-floating {
+    position: static;
+    max-width: none;
+    margin-top: 1rem;
+  }
+
   .home-hero-badge {
     width: 100%;
     align-items: center;
@@ -1504,5 +1740,16 @@ h3 {
   .deliverables-panel,
   .cta-panel {
     padding: 1.45rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .illustration-section {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .illustration-image {
+    order: 0;
   }
 }
